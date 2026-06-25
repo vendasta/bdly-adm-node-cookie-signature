@@ -1,0 +1,6 @@
+services:
+  - name: bdly-adm-node-cookie-signature
+    owner: about-me
+    language: javascript
+    nonServiceType: library
+    description: "cookie signing"
